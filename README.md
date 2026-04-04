@@ -124,5 +124,6 @@ By targeting **timing (weekends & summer)**, **bike preference (electric bikes)*
 - **ggplot2**
 - **lubridate**
 - **R Markdown**
+- **R Programming**
 
 ---
